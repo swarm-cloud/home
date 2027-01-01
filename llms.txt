@@ -1,0 +1,50 @@
+# SwarmCloud
+
+> SwarmCloud SDK documentation for peer-assisted streaming and file delivery on the web, mobile devices, and desktop.
+
+## Web players and file delivery
+
+- [Video.js with VHS integration](https://www.swarmcloud.net/home/vhs): For Video.js HTTP Streaming (VHS) playing HLS or MPEG-DASH.
+- [Video.js with VHS API & Config](https://www.swarmcloud.net/home/vhs/API): Engine lifecycle, exceptions, and HTTP and P2P traffic counters.
+- [Video.js with videojs-hlsjs-plugin](https://www.swarmcloud.net/home/web-hls/players#videojs): Demo and sample code for Video.js using hls.js through this plugin.
+- [HLS player examples](https://www.swarmcloud.net/home/web-hls/players): Sample code for hls.js, ArtPlayer, JW Player, Clappr, and other players.
+- [Web HLS CDN links](https://www.swarmcloud.net/home/web-hls/CDN): Script URLs for loading the Web HLS SDK.
+- [Web HLS integration](https://www.swarmcloud.net/home/web-hls): Standalone and bundled hls.js, native HLS playback, optional Service Worker setup, and Electron.
+- [Web HLS API & Config](https://www.swarmcloud.net/home/web-hls/API): Engine options, channelId, traffic events, and cleanup.
+- [Shaka Player integration](https://www.swarmcloud.net/home/shaka): HLS and MPEG-DASH playback with Shaka Player.
+- [Shaka Player API & Config](https://www.swarmcloud.net/home/shaka/API): Configuration, methods, and P2P statistics.
+- [dash.js integration](https://www.swarmcloud.net/home/dashjs): MPEG-DASH playback using the dash.js MediaPlayer.
+- [dash.js API & Config](https://www.swarmcloud.net/home/dashjs/API): Configuration, methods, and P2P statistics.
+- [RxPlayer integration](https://www.swarmcloud.net/home/rx-player): MPEG-DASH playback with RxPlayer.
+- [RxPlayer API & Config](https://www.swarmcloud.net/home/rx-player/API): Configuration, methods, and P2P statistics.
+- [Bitmovin integration](https://www.swarmcloud.net/home/bitmovin): HLS and MPEG-DASH playback with Bitmovin Player.
+- [Bitmovin API & Config](https://www.swarmcloud.net/home/bitmovin/API): Configuration, methods, and P2P statistics.
+- [THEOplayer integration](https://www.swarmcloud.net/home/theoplayer): HLS and MPEG-DASH playback with THEOplayer.
+- [THEOplayer API & Config](https://www.swarmcloud.net/home/theoplayer/API): Configuration, methods, and P2P statistics.
+- [MP4/MP3 integration](https://www.swarmcloud.net/home/media): Progressive MP4 and MP3 playback using a Service Worker and HTTP range requests.
+- [MP4/MP3 API & Config](https://www.swarmcloud.net/home/media/API): Configuration, methods, and P2P statistics.
+- [File Downloader integration](https://www.swarmcloud.net/home/download): Peer-assisted file downloads, CORS, range requests, and saving files.
+- [File Downloader API & Config](https://www.swarmcloud.net/home/download/API): Configuration, methods, and P2P statistics.
+
+## Mobile and cross-platform SDKs
+
+- [Android integration](https://www.swarmcloud.net/home/android): Kotlin and Java setup, HLS and DASH playback URLs, and ExoPlayer integration.
+- [Android API & Config](https://www.swarmcloud.net/home/android/API): Configuration, methods, and P2P statistics.
+- [iOS/tvOS/macOS integration](https://www.swarmcloud.net/home/ios): Swift and Objective-C setup, engine initialization, and HLS playback.
+- [iOS/tvOS/macOS API & Config](https://www.swarmcloud.net/home/ios/API): Configuration, methods, and P2P statistics.
+- [Flutter integration](https://www.swarmcloud.net/home/flutter): Android, iOS, and macOS setup, playback, and stream switching.
+- [Flutter API & Config](https://www.swarmcloud.net/home/flutter/API): Configuration, methods, and P2P statistics.
+- [React Native integration](https://www.swarmcloud.net/home/rn): Android and iOS setup, HLS player examples, and traffic monitoring.
+- [React Native API & Config](https://www.swarmcloud.net/home/rn/API): Configuration, methods, and P2P statistics.
+
+## Account and configuration
+
+- [Getting started](https://www.swarmcloud.net/home/guides/getting-started): Domain validation, App ID registration, and SDK tokens.
+- [Tracker zones](https://www.swarmcloud.net/home/guides/tracker): Available regions and platform-specific tracker settings.
+- [Signaling service](https://www.swarmcloud.net/home/guides/signaling): Server status, custom signaling addresses, and authentication.
+
+## Testing and troubleshooting
+
+- [React Native traffic verification](https://www.swarmcloud.net/home/rn#verify-playback-and-traffic): Two-device playback, peer counts, and P2P transfer counters.
+- [P2P troubleshooting](https://www.swarmcloud.net/home/guides/troubleshooting): Multi-client tests, web and mobile logs, and common errors.
+- [P2P optimization](https://www.swarmcloud.net/home/guides/optimization): Live HLS playlist settings, HTTP range requests, and platform-specific tuning.
